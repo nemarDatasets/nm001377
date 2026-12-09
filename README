@@ -1,0 +1,39 @@
+# A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults. This deposit contains 28 participant(s); 84 EEG recording(s); task(s): motorimagery, restpost, restpre. Source record: https://zenodo.org/records/22110519.
+This dataset contains raw transcranial magnetic stimulation combined with electroencephalography (TMS–EEG) recordings from 28 healthy, right-handed participants who completed a kinesthetic motor imagery experiment. For each participant, three EEG recordings are provided: Pre-task resting-state EEG (restpre) — 10 minutes of eyes-open resting-state EEG acquired before the motor imagery experiment while participants maintained visual fixation on a centrally presented cross. Motor imagery TMS–EEG (motorimagery) — continuous EEG, EOG, and EMG recordings acquired during 200 kinesthetic motor imagery trials. Participants imagined repetitive tapping movements of either the right or left index finger while single-pulse TMS was delivered over the left primary motor cortex. Post-task resting-state EEG (restpost) — 10 minutes of eyes-open resting-state EEG acquired after completion of the motor imagery task using the same resting-state protocol. EEG was recorded at a 5000 Hz sampling rate using a BrainAmp DC amplifier (Brain Products GmbH) with a 64-channel EasyCap. The recordings include EEG, EOG, and EMG channels. The EMG was recorded from the right first dorsal interosseous muscle. The reco
+
+This BIDS dataset contains 84 recordings (84 BrainVision) from 28 subject labels, 26.9 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Delbari, Motahare, Herrmann, Christoph S., Debener, Stefan. "A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults". https://zenodo.org/records/22110519. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults, https://doi.org/10.5281/zenodo.22110519 (CC-BY-4.0), retrieved 2026-12-09.
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 28 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in BrainVision format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+
+- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 84 of the 84 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 2 .json file(s); 1 .tsv file(s); 1 .md file(s); everything in the 29 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 5000.0 Hz.
+
+## Licence and ethics status (2026-12-09)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was reviewed and approved by the ethics committee of the Carl von Ossietzky University of Oldenburg (Drs. No. EK/2024/057), Oldenburg Germany. (upstream_readme:README.md).
+
+## At a glance
+
+- 28 participant(s); 84 EEG recording(s); task(s): motorimagery, restpost, restpre; device (sidecar): Brain Products; sampling 5000.0 Hz (conversion is signal-identical; details in Conversion above).

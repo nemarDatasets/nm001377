@@ -1,0 +1,25 @@
+{
+  "Name": "A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Delbari, Motahare",
+    "Herrmann, Christoph S.",
+    "Debener, Stefan"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.22110519",
+      "URL": "https://zenodo.org/records/22110519"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/22110519"
+  ],
+  "EthicsApprovals": [
+    "The study was reviewed and approved by the ethics committee of the Carl von Ossietzky University of Oldenburg (Drs. No. EK/2024/057), Oldenburg Germany."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
