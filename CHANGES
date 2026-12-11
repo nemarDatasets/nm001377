@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Pinned SourceDatasets Version (2026-10-26) on Zenodo record 22110519 and linked companion preprint 10.64898/2026.09.10.750602.
+  - Added BrainAmp DC model metadata and documented the 65 numbered upstream BrainVision channels and 28-of-30 participant cohort in README.
+  - Added .gitattributes keeping metadata and HTML files in regular Git.
+
 1.0.1 2026-12-09
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -8,4 +13,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-09
-  - NEMAR BIDS conversion of A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults (DOI 10.5281/zenodo.22110519): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults (DOI 10.5281/zenodo.22110519): initial BIDS conversion from upstream release.

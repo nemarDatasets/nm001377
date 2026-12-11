@@ -11,15 +11,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.22110519",
-      "URL": "https://zenodo.org/records/22110519"
+      "URL": "https://zenodo.org/records/22110519",
+      "Version": "2026-10-26"
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.64898/2026.09.10.750602",
     "https://zenodo.org/records/22110519"
   ],
   "EthicsApprovals": [
     "The study was reviewed and approved by the ethics committee of the Carl von Ossietzky University of Oldenburg (Drs. No. EK/2024/057), Oldenburg Germany."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the upstream dataset release (Delbari, Herrmann, & Debener, 2026, Zenodo, https://doi.org/10.5281/zenodo.22110519) and the companion preprint (https://doi.org/10.64898/2026.09.10.750602)."
 }

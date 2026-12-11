@@ -2,38 +2,30 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults. This deposit contains 28 participant(s); 84 EEG recording(s); task(s): motorimagery, restpost, restpre. Source record: https://zenodo.org/records/22110519.
-This dataset contains raw transcranial magnetic stimulation combined with electroencephalography (TMS–EEG) recordings from 28 healthy, right-handed participants who completed a kinesthetic motor imagery experiment. For each participant, three EEG recordings are provided: Pre-task resting-state EEG (restpre) — 10 minutes of eyes-open resting-state EEG acquired before the motor imagery experiment while participants maintained visual fixation on a centrally presented cross. Motor imagery TMS–EEG (motorimagery) — continuous EEG, EOG, and EMG recordings acquired during 200 kinesthetic motor imagery trials. Participants imagined repetitive tapping movements of either the right or left index finger while single-pulse TMS was delivered over the left primary motor cortex. Post-task resting-state EEG (restpost) — 10 minutes of eyes-open resting-state EEG acquired after completion of the motor imagery task using the same resting-state protocol. EEG was recorded at a 5000 Hz sampling rate using a BrainAmp DC amplifier (Brain Products GmbH) with a 64-channel EasyCap. The recordings include EEG, EOG, and EMG channels. The EMG was recorded from the right first dorsal interosseous muscle. The reco
+Raw concurrent transcranial magnetic stimulation and electroencephalography (TMS-EEG) BIDS dataset (`DatasetType: "raw"`) from 28 healthy right-handed adults completing pre-task resting state (`task-restpre`), single-pulse left-M1 TMS during kinesthetic left/right index-finger motor imagery (`task-motorimagery`), and post-task resting state (`task-restpost`). This deposit contains all 84 continuous BrainVision recordings (`.vhdr`/`.vmrk`/`.eeg`, `26.91 h` total measured from recording headers; 3 recordings per participant).
 
-This BIDS dataset contains 84 recordings (84 BrainVision) from 28 subject labels, 26.9 h of data in total (measured from the file headers).
+## Source and upstream citation
 
+- Upstream dataset title: `A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults`
+- Pinned source release: Delbari, Motahare; Herrmann, Christoph S.; Debener, Stefan (2026). Zenodo, record `22110519` (published `2026-10-26`), https://doi.org/10.5281/zenodo.22110519 (`https://zenodo.org/records/22110519`).
+- Registered licence: `CC-BY-4.0` (Creative Commons Attribution 4.0 International as registered in Zenodo/DataCite metadata for `10.5281/zenodo.22110519`; note that the internal `dataset_description.json` inside the archive carries a `"CC0"` string, and the more specific attribution licence `CC-BY-4.0` is preserved here).
+- Companion publication: Delbari, M., Herrmann, C. S., & Debener, S. (2026). bioRxiv preprint, https://doi.org/10.64898/2026.09.10.750602
 
-## Citation and contact
+## Participants, recordings, and hardware
 
-Delbari, Motahare, Herrmann, Christoph S., Debener, Stefan. "A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults". https://zenodo.org/records/22110519. This deposit is a signal-identical BIDS conversion of that release.
+- Participants: 28 (`sub-01` to `sub-30` with 28 included subjects, matching upstream `participants.tsv` and the 28 `sub-*.zip` archives in Zenodo `22110519`). As reported in `10.64898/2026.09.10.750602`, 30 healthy adults were recruited and 2 were excluded due to technical EEG recording issues, yielding the final sample of 28 participants. `participants.tsv` in this deposit retains subject labels only (questionnaire and demographic columns omitted for privacy).
+- Tasks and recordings: 84 continuous BrainVision recordings (`5000 Hz` sampling rate, hardware online filter `0.016-1000 Hz`):
+  - `task-restpre` (28 recordings, ~10 min eyes-open fixation before motor imagery),
+  - `task-motorimagery` (28 recordings, ~40 min continuous TMS-EEG across 200 kinesthetic finger-tapping imagery trials with single-pulse TMS at 80% resting motor threshold),
+  - `task-restpost` (28 recordings, ~10 min eyes-open fixation after motor imagery).
+- Hardware and channels: Recorded with a TMS-compatible **Brain Products BrainAmp DC** system (`5000 Hz`, `0.1 uV/bit`). Each upstream BrainVision header stores 65 numbered channels (`1`-`65` in `uV`, comprising the equidistant EasyCap scalp montage alongside EOG and right first dorsal interosseous EMG channels without separate string labels in the raw `.vhdr` headers; preserved as 65 numbered channels in `*_channels.tsv`).
+- De-identification: BrainVision files were retained unmodified apart from renaming/referencing and scrubbing `New Segment` marker timestamps to `19000101000000000000` across all 84 `.vmrk` files.
 
-## Source
-Upstream record: A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults, https://doi.org/10.5281/zenodo.22110519 (CC-BY-4.0), retrieved 2026-12-09.
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 28 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+## What was omitted
 
-## What was converted
-- Every EEG/physiological recording in BrainVision format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+The 28 upstream `sub-*.zip` archive wrappers and root demographic/questionnaire columns in `participants.tsv` are omitted and remain referenced at https://zenodo.org/records/22110519.
 
-- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 84 of the 84 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+## Ethics
 
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 2 .json file(s); 1 .tsv file(s); 1 .md file(s); everything in the 29 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
-
-## Conversion
-
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 5000.0 Hz.
-
-## Licence and ethics status (2026-12-09)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The study was reviewed and approved by the ethics committee of the Carl von Ossietzky University of Oldenburg (Drs. No. EK/2024/057), Oldenburg Germany. (upstream_readme:README.md).
-
-## At a glance
-
-- 28 participant(s); 84 EEG recording(s); task(s): motorimagery, restpost, restpre; device (sidecar): Brain Products; sampling 5000.0 Hz (conversion is signal-identical; details in Conversion above).
+`EthicsApprovals` quotes the upstream Zenodo `22110519` `README.md` verbatim:
+"The study was reviewed and approved by the ethics committee of the Carl von Ossietzky University of Oldenburg (Drs. No. EK/2024/057), Oldenburg Germany."
