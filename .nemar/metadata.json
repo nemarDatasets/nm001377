@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults",
-  "description": "Raw concurrent TMS-EEG dataset from 28 healthy right-handed adults, comprising pre-task resting state, single-pulse left primary motor cortex TMS during kinesthetic left/right index-finger motor imagery, and post-task resting state. The deposit contains 84 continuous BrainVision recordings (3 per participant) acquired at 5000 Hz, organized according to BIDS.",
-  "methods_description": "Recordings were made with a TMS-compatible Brain Products BrainAmp DC system at 5000 Hz with a 0.016-1000 Hz hardware online filter, using an equidistant EasyCap scalp montage plus EOG and right first dorsal interosseous EMG channels (65 channels). Each participant completed about 10 min of eyes-open resting state, about 40 min of motor imagery with 200 trials and single-pulse TMS at 80% resting motor threshold, and about 10 min of post-task resting state.",
+  "description": "Raw concurrent TMS-EEG recordings from 28 healthy right-handed adults, comprising pre-task resting state, single-pulse left-M1 TMS during kinesthetic left/right index-finger motor imagery, and post-task resting state. The dataset contains 84 continuous BrainVision recordings (about 26.9 hours) at 5000 Hz, organized in BIDS with event markers for cues and TMS pulses. It supports investigation of how pre-stimulus sensorimotor brain activity relates to TMS-evoked potentials.",
+  "methods_description": "Concurrent TMS-EEG was recorded with a Brain Products BrainAmp DC system at 5000 Hz (online filter 0.016-1000 Hz) using an EasyCap montage, with EOG and right first dorsal interosseous EMG channels. Each participant completed ~10 min eyes-open resting state, ~40 min of 200 motor imagery trials with single-pulse TMS to left M1 at 80% resting motor threshold, and ~10 min post-task resting state. TMS-EEG clock synchronization used a Brain Products SyncBox.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,20 +27,15 @@
   },
   "keywords": [
     {
-      "term": "TMS-EEG"
+      "term": "EEG"
     },
     {
-      "term": "EEG"
+      "term": "TMS-EEG"
     },
     {
       "term": "Transcranial Magnetic Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "motor imagery"
@@ -49,7 +44,12 @@
       "term": "resting state"
     },
     {
-      "term": "motor cortex"
+      "term": "TMS-evoked potentials"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     }
   ],
   "related_identifiers": [
@@ -71,7 +71,7 @@
     {
       "identifier": "10.64898/2026.09.10.750602",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -92,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2ba2cf48904e30bdd9b205ecc1079f25fb508273b4a04384a59fa47b88d5692b"
+  "source_hash": "52decc856897465673c0b0946f5d46e7dd61439acbeea330b5f44023de2aca90"
 }
