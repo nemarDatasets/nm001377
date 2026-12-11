@@ -1,57 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "authors": {
-    "Delbari, Motahare": {},
-    "Herrmann, Christoph S.": {},
-    "Debener, Stefan": {}
-  },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.22110519",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001377",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001377",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
   "title": "A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults",
+  "description": "Raw concurrent TMS-EEG dataset from 28 healthy right-handed adults, comprising pre-task resting state, single-pulse left primary motor cortex TMS during kinesthetic left/right index-finger motor imagery, and post-task resting state. The deposit contains 84 continuous BrainVision recordings (3 per participant) acquired at 5000 Hz, organized according to BIDS.",
+  "methods_description": "Recordings were made with a TMS-compatible Brain Products BrainAmp DC system at 5000 Hz with a 0.016-1000 Hz hardware online filter, using an equidistant EasyCap scalp montage plus EOG and right first dorsal interosseous EMG channels (65 channels). Each participant completed about 10 min of eyes-open resting state, about 40 min of motor imagery with 200 trials and single-pulse TMS at 80% resting motor threshold, and about 10 min of post-task resting state.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "58.65 GB (170 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "A BIDS-formatted dataset of transcranial magnetic stimulation combined with EEG (TMS–EEG) recordings from 28 healthy, right-handed adults. Each participant has three recordings: pre-task and post-task 10-minute eyes-open resting-state EEG, and a TMS–EEG session with 200 kinesthetic motor imagery trials of right or left index finger tapping, with single-pulse TMS delivered over the left primary motor cortex.",
-  "methods_description": "EEG was recorded at 5000 Hz with a BrainAmp DC amplifier (Brain Products) and a 64-channel EasyCap, together with EOG and EMG from the right first dorsal interosseous muscle. Resting-state recordings lasted 10 minutes with visual fixation on a central cross. The motor imagery task comprised 200 trials with single-pulse TMS over left primary motor cortex.",
+  "authors": {
+    "Delbari, Motahare": {},
+    "Herrmann, Christoph S.": {
+      "orcid": "0000-0003-0323-2272",
+      "affiliations": [
+        {
+          "name": "Experimental Psychology Lab, Department of Psychology, School of Medicine and Health Sciences, Carl von Ossietzky Universität Oldenburg, Oldenburg, Germany"
+        }
+      ]
+    },
+    "Debener, Stefan": {
+      "orcid": "0000-0003-4265-5542",
+      "affiliations": [
+        {
+          "name": "Neuropsychology Lab, Department of Psychology, School of Medicine and Health Sciences, Carl von Ossietzky Universität Oldenburg, Oldenburg, Germany"
+        }
+      ]
+    }
+  },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "TMS-EEG"
     },
     {
-      "term": "TMS-EEG"
+      "term": "EEG"
     },
     {
       "term": "Transcranial Magnetic Stimulation",
@@ -73,5 +52,45 @@
       "term": "motor cortex"
     }
   ],
-  "source_hash": "e96fa100646a20eb3c8227b65e9dc56740c7d758ef64671e0ffabeb1db48c502"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22110519",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001377",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001377",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.64898/2026.09.10.750602",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "58.65 GB (170 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "2ba2cf48904e30bdd9b205ecc1079f25fb508273b4a04384a59fa47b88d5692b"
 }
