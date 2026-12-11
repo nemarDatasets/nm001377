@@ -1,19 +1,26 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event."
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event."
+  },
+  "trial_type": {
+    "Description": "BrainVision marker string from upstream Zenodo 22110519 recordings (note: in sub-05 to sub-09 task-motorimagery, Stimulus/S  1 and Stimulus/S  2 cue markers are absent upstream due to an acquisition synchronization issue while Response/R128 TMS triggers remain present).",
+    "Levels": {
+      "Stimulus/S  1": "Cue for right-hand (right index finger) kinesthetic motor imagery",
+      "Stimulus/S  2": "Cue for left-hand (left index finger) kinesthetic motor imagery",
+      "Response/R128": "Single-pulse transcranial magnetic stimulation (TMS) trigger pulse",
+      "SyncStatus/Sync On": "Brain Products SyncBox TMS-EEG synchronization on pulse",
+      "SyncStatus/Sync Off": "Brain Products SyncBox TMS-EEG synchronization off status marker"
     }
+  }
 }

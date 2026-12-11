@@ -1,3 +1,7 @@
+1.0.3 2026-12-11
+  - Corrected README subject-ID range to continuous 28-subject numbering and documented omitted upstream sourcedata.zip Visor2 neuronavigation coordinates.
+  - Added upstream event marker code dictionary to all 84 *_events.json sidecars and README along with the upstream acquisition sync limitation.
+
 1.0.2 2026-12-11
   - Pinned SourceDatasets Version (2026-10-26) on Zenodo record 22110519 and linked companion preprint 10.64898/2026.09.10.750602.
   - Added BrainAmp DC model metadata and documented the 65 numbered upstream BrainVision channels and 28-of-30 participant cohort in README.

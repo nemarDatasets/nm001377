@@ -22,6 +22,6 @@
   "EthicsApprovals": [
     "The study was reviewed and approved by the ethics committee of the Carl von Ossietzky University of Oldenburg (Drs. No. EK/2024/057), Oldenburg Germany."
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the upstream dataset release (Delbari, Herrmann, & Debener, 2026, Zenodo, https://doi.org/10.5281/zenodo.22110519) and the companion preprint (https://doi.org/10.64898/2026.09.10.750602)."
 }
