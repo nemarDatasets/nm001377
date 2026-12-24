@@ -36,6 +36,10 @@ All 84 `*_events.tsv` files and their companion `*_events.json` sidecars record 
 
 The 28 upstream `sub-*.zip` archive wrappers, upstream `sourcedata.zip` (containing 28 per-subject Visor2 TMS neuronavigation coordinate CSV files under `sourcedata/Neuronavigation/`), and root demographic/questionnaire columns in `participants.tsv` are omitted and remain available at https://zenodo.org/records/22110519.
 
+## Participant table (added in 1.0.4)
+
+`participants.tsv` carries the eight columns of the upstream `participants.tsv` of Zenodo record 22110519 (`age`, `sex`, `handedness`, `stimulation_intensity`, `moca_score`, `bdi_score`, `kviq_visual`, `kviq_kinesthetic`), and `participants.json` their upstream descriptions. The depositors publish this table openly in the record, under CC-BY-4.0 (the archive's `dataset_description.json` says CC0), and their README says "Participant demographic information and questionnaire scores are provided in participants.tsv". This supersedes the statements above that these columns are omitted. Evidence: `code/receipts/2026-12-24_participant-columns.md`.
+
 ## Ethics
 
 `EthicsApprovals` quotes the upstream Zenodo `22110519` `README.md` verbatim:

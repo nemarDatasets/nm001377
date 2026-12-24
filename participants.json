@@ -1,5 +1,39 @@
 {
   "participant_id": {
     "Description": "Subject label taken from the upstream file or folder names"
+  },
+  "age": {
+    "Description": "Age of the participant",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "handedness": {
+    "Description": "Handedness assessed using the Edinburgh Handedness Inventory",
+    "Levels": {
+      "R": "Right",
+      "L": "Left"
+    }
+  },
+  "stimulation_intensity": {
+    "Description": "TMS stimulation intensity used during the experiment",
+    "Units": "% of maximum stimulator output"
+  },
+  "moca_score": {
+    "Description": "Montreal Cognitive Assessment total score"
+  },
+  "bdi_score": {
+    "Description": "Beck Depression Inventory-II total score"
+  },
+  "kviq_visual": {
+    "Description": "Visual imagery subscale score from the Kinesthetic and Visual Imagery Questionnaire"
+  },
+  "kviq_kinesthetic": {
+    "Description": "Kinesthetic imagery subscale score from the Kinesthetic and Visual Imagery Questionnaire"
   }
 }

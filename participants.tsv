@@ -1,29 +1,29 @@
-participant_id
-sub-01
-sub-02
-sub-03
-sub-04
-sub-05
-sub-06
-sub-07
-sub-08
-sub-09
-sub-10
-sub-11
-sub-12
-sub-13
-sub-14
-sub-15
-sub-16
-sub-17
-sub-18
-sub-19
-sub-20
-sub-21
-sub-22
-sub-23
-sub-24
-sub-25
-sub-26
-sub-27
-sub-28
+participant_id	age	sex	handedness	stimulation_intensity	moca_score	bdi_score	kviq_visual	kviq_kinesthetic
+sub-01	27	M	R	52	27	2	15	13
+sub-02	25	F	R	21	30	0	18	13
+sub-03	24	M	R	48	28	0	18	19
+sub-04	24	F	R	60	29	15	15	13
+sub-05	20	F	R	65	28	11	20	18
+sub-06	28	M	R	52	29	4	17	16
+sub-07	28	F	R	54	28	2	14	14
+sub-08	28	F	R	68	29	0	20	13
+sub-09	20	F	R	76	30	4	14	9
+sub-10	23	F	R	57	28	1	5	10
+sub-11	23	F	R	76	28	0	12	12
+sub-12	24	F	R	60	28	15	6	13
+sub-13	24	F	R	64	29	16	11	13
+sub-14	24	F	R	48	27	9	15	9
+sub-15	25	M	R	40	28	1	15	12
+sub-16	26	M	R	56	29	4	10	8
+sub-17	19	F	R	52	29	2	17	9
+sub-18	30	F	R	61	29	1	19	16
+sub-19	24	M	R	55	29	6	19	16
+sub-20	25	F	R	65	30	0	9	12
+sub-21	22	F	R	56	29	2	5	13
+sub-22	26	F	R	52	30	9	15	9
+sub-23	28	F	R	62	26	12	15	9
+sub-24	28	F	R	66	27	6	14	11
+sub-25	22	F	R	62	30	0	0	12
+sub-26	21	F	R	50	29	0	15	18
+sub-27	30	F	R	60	26	8	11	13
+sub-28	23	F	R	72	27	2	13	12
