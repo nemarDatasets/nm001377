@@ -1,3 +1,6 @@
+1.0.4 2026-12-24
+  - participants.tsv and participants.json: added the 8 demographic and questionnaire columns of the upstream participants.tsv (Zenodo 22110519) with their upstream descriptions; README section 'Participant table'. Receipt: code/receipts/2026-12-24_participant-columns.md.
+
 1.0.3 2026-12-11
   - Corrected README subject-ID range to continuous 28-subject numbering and documented omitted upstream sourcedata.zip Visor2 neuronavigation coordinates.
   - Added upstream event marker code dictionary to all 84 *_events.json sidecars and README along with the upstream acquisition sync limitation.
