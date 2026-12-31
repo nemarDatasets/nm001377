@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A BIDS-formatted TMS–EEG dataset with resting-state recordings in healthy adults",
-  "description": "Concurrent transcranial magnetic stimulation and EEG (TMS-EEG) recordings from 28 healthy right-handed adults. Each participant completed a pre-task resting state, a session of single-pulse left primary motor cortex TMS during kinesthetic left/right index-finger motor imagery, and a post-task resting state. The dataset contains 84 continuous BrainVision recordings in BIDS format, with event markers for motor imagery cues and TMS pulses.",
-  "methods_description": "Recordings used a TMS-compatible Brain Products BrainAmp DC system at 5000 Hz with an equidistant EasyCap scalp montage, plus EOG and right first dorsal interosseous EMG channels. Each participant completed about 10 min of eyes-open resting state, about 40 min of TMS-EEG across 200 kinesthetic finger-tapping imagery trials with single-pulse TMS at 80% resting motor threshold, and about 10 min of eyes-open resting state again.",
+  "description": "A BIDS-formatted concurrent TMS-EEG dataset from 28 healthy right-handed adults. Each participant completed a pre-task resting state, a single-pulse left primary motor cortex TMS session during kinesthetic left/right index-finger motor imagery, and a post-task resting state. The dataset contains 84 continuous BrainVision recordings sampled at 5000 Hz.",
+  "methods_description": "Concurrent TMS-EEG was recorded with a Brain Products BrainAmp DC system at 5000 Hz, with 65 channels including scalp EEG, EOG and right first dorsal interosseous EMG. Single-pulse TMS was applied to left M1 at 80% resting motor threshold during 200 kinesthetic finger-tapping imagery trials (~40 min). Eyes-open resting-state recordings of ~10 min were acquired before and after the task.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -71,7 +71,7 @@
     {
       "identifier": "10.64898/2026.09.10.750602",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -87,10 +87,10 @@
     ".html",
     ".json",
     ".md",
+    ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "3df9f8e3143130582c36dc34514a2eb3306563e7d355ccb41cfcf4736ac01342"
+  "source_hash": "41a13c87add13507e5cd4f1f0080cf6aaab38df106ba0aa2459c558d914d795c"
 }
